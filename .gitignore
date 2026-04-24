@@ -1,0 +1,76 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains
+.idea/
+
+# Test
+[Tt]est[Rr]esults/
+
+# Package data
+Packages/
+
+# Unity specific
+*.pidb.lock
+*.pidb.meta
+*.pidb
+*.meta.lock
+*.meta
+*.asset
+Assembly-CSharp.csproj
+Assembly-CSharp-firstpass.csproj
+Assembly-CSharp-Editor.csproj
+Assembly-CSharp-Editor-firstpass.csproj
+*.sln
+*.slnx
+*.csproj
+*.unityproj
+*.props
+*.targets
+*.cache
+*.log
+*.crlog
+*.tlog
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build
+ExportedObj/
+*.app
+*.mdb
+*.pdb
+*.dll
+*.exe
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Unity specific - URP/HDRP
+*GlobalVolumeProfile.asset
+*VolumeProfile.asset
+
+# Build player
+Builds/
